@@ -1,1 +1,1 @@
-Welcome to the Caries-del-Biber-n wiki!
+Hola, somos Lucía Mingo, Alba Hernández y Candela Juanes. Somos del grupo Caries de biberón.
