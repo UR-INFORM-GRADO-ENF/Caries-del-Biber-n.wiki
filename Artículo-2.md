@@ -1,4 +1,4 @@
-Artículo 2- Estudio de maloclusión y caries en población infantil en Guinea-Bissau.
+Estudio de maloclusión y caries en población infantil en Guinea-Bissau.
 ## 
 Resumen.
 ### 
