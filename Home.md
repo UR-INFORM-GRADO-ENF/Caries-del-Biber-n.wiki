@@ -17,3 +17,5 @@ Hola, somos Lucía Mingo, Alba Hernández y Candela Juanes. Somos del grupo Cari
 [Diapositiva 4](https://github.com/UR-INFORM-GRADO-ENF/Caries-del-Biber-n/wiki/Diapositiva-4.-Tratamiento.)
 
 [Diapositiva 5](https://github.com/UR-INFORM-GRADO-ENF/Caries-del-Biber-n/wiki/Diapositiva-5.-Aplicación-de-la-enfermera.)
+
+[Diapositiva 6](https://github.com/UR-INFORM-GRADO-ENF/Caries-del-Biber-n/blob/master/Aplicación%20de%20la%20enfermera.jpeg)
