@@ -1,0 +1,6 @@
+Historia de la caries del biberón. Qué afecta y qué no realmente. 
+
+![Historia](https://github.com/UR-INFORM-GRADO-ENF/Caries-del-Biber-n/blob/master/Historia%20del%20biberón.jpeg)
+
+Con anterioridad al uso del biberón, era muy poco frecuente hallar caires en los dientes de los bebés. Al estudiar cráneos que datan de 500 a 1000 años de antigüedad, los odontólogos Brian Palmer y Harold Torney, hallaron que la tasa de caries dental era inferior al 0,2%. A partir de esta investigación, el Dr. Palmer llegó a la conclusión que la lactancia materna no ocasiona caries dental. La lactancia materna ha sido el modo habitual de alimentar al lactante en gran parte de nuestra historia; al lactante se le amamantaba durante años, tanto de noche como de día. El deterioro dental se ha profundizado a medida que hemos ido incorporando almidones y azúcares refinados en nuestras dietas.
+Como conclusión, esto nos indica que los alimentos duros y sin refinar favorecen la autolimpieza de los dientes, mientras que los productos procesados, ricos en hidrato de carbono (azucares y almidón) y que no exigen tanta masticación ni fricción entre las piezas dentales, han dado lugar al aumento de este padecimiento bucal.
